@@ -84,7 +84,7 @@ lib/
 ```bash
 # Clone the repo
 git clone <repository_url>
-cd zorvyn_sync
+cd Zpendr
 
 # Install dependencies
 flutter pub get
